@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InfoTech Blog</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+nav{
+    background:#084298;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+.post{
+    background:white;
+    padding:20px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.post img{
+    width:100%;
+    border-radius:8px;
+    margin:15px 0;
+}
+
+.post h2{
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>InfoTech Blog</h1>
+<p>Informação, tecnologia e curiosidades.</p>
+</header>
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Tecnologia</a>
+<a href="#">Curiosidades</a>
+<a href="#">Contato</a>
+</nav>
+
+<div class="container">
+
+<div class="post">
+<h2>O que é Inteligência Artificial?</h2>
+
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200" alt="IA">
+
+<p>
+A Inteligência Artificial (IA) é uma área da tecnologia que permite que computadores
+realizem tarefas que normalmente exigiriam inteligência humana, como reconhecer imagens,
+traduzir idiomas e responder perguntas.
+</p>
+
+<br>
+
+<p>
+Hoje ela está presente em celulares, carros, redes sociais, assistentes virtuais e
+até na medicina.
+</p>
+
+</div>
+
+<div class="post">
+<h2>5 Curiosidades sobre a Internet</h2>
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200" alt="Internet">
+
+<ul>
+<li>Mais de 5 bilhões de pessoas utilizam a internet.</li>
+<li>O primeiro site criado continua disponível até hoje.</li>
+<li>Milhões de pesquisas são feitas no Google todos os minutos.</li>
+<li>Existem bilhões de páginas na web.</li>
+<li>A internet conecta praticamente todos os países do mundo.</li>
+</ul>
+
+</div>
+
+<div class="post">
+<h2>Como proteger seus dados?</h2>
+
+<p>
+Para navegar com segurança, utilize senhas fortes, mantenha seus aplicativos atualizados,
+evite clicar em links desconhecidos e utilize autenticação em dois fatores sempre que possível.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 InfoTech Blog - Projeto Escolar</p>
+</footer>
+<div style="margin-top:30px; text-align:center;">
+    <button id="curtir" style="
+        background:#007bff;
+        color:white;
+        border:none;
+        padding:10px 20px;
+        border-radius:8px;
+        cursor:pointer;
+        font-size:16px;">
+        ❤️ Curtir
+    </button>
+
+    <p>Curtidas: <span id="contador">0</span></p>
+</div>
+
+<script>
+let curtidas = localStorage.getItem("curtidasBlog");
+
+if (curtidas === null) {
+    curtidas = 0;
+}
+
+document.getElementById("contador").textContent = curtidas;
+
+document.getElementById("curtir").addEventListener("click", function () {
+    curtidas++;
+    localStorage.setItem("curtidasBlog", curtidas);
+    document.getElementById("contador").textContent = curtidas;
+});
+</script>
+
+</body>
+</html>
